@@ -148,6 +148,7 @@ http://127.0.0.1:8000
 
 ## Estrutura principal do projeto
 
+
 ```text
 Educapro/
 ├── app/
@@ -173,7 +174,6 @@ Educapro/
 ├── package.json
 └── README.md
 ```
-
 ## Objetivo final
 
 O EducaPro busca oferecer uma ferramenta simples e organizada para auxiliar estudantes no planejamento de suas atividades escolares, reunindo em um único ambiente o gerenciamento de matérias, tarefas, anotações e calendário de estudos.
