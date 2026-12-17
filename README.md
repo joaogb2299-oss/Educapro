@@ -4,7 +4,8 @@
 
 O **EducaPro** é uma plataforma web desenvolvida para auxiliar estudantes na organização da rotina escolar. O sistema reúne ferramentas para gerenciar matérias, tarefas, anotações e compromissos em um calendário de estudos.
 
-O objetivo é facilitar o planejamento dos estudos, melhorar a organização das atividades e ajudar os estudantes a acompanhar seu progresso.
+O objetivo é facilitar o planejamento dos estudos, melhorar a organização das atividades e ajudar os estudantes a acompanhar seu progresso.Tornando algo mais prático e 
+eficaz!
 
 ### Funcionalidades implementadas
 
@@ -21,7 +22,7 @@ O objetivo é facilitar o planejamento dos estudos, melhorar a organização das
 
 ## Integrantes
 
-- João Gabriel Soares Gomes da Silva
+- João Gabriel Soares Gomes da Silva 
 - Geirryson Costa Vieira
 
 ## Tecnologias utilizadas
